@@ -1,0 +1,19 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.6.0/asset.schema.json",
+  "schema": 1,
+  "name": "striped-wool",
+  "title": "Striped wool",
+  "description": "Cream wool with rust, tan and blue-grey stripes, for Blender and Cycles.",
+  "version": "1.0.0",
+  "type": "material",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/striped-wool",
+  "tags": ["blanket", "cloth", "fabric", "stripes", "wool"],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {"tested": "5.3"},
+  "dependencies": {"open": {"StoryUniverseStudio/wool": "1.0.0"}},
+  "interface": {
+    "offers": [{"name": "Striped wool", "kind": "material", "file": "Striped wool.blend", "attributes": ["damp", "grime", "soot", "stripe", "tone"]}],
+    "ready_made": [{"file": "Striped wool - 1K.blend", "level": "1K"}, {"file": "Striped wool - 4K.blend", "level": "4K"}]
+  }
+}
