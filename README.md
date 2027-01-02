@@ -58,4 +58,5 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.0.1:** now lists Wool 1.0.1. The Blender files are the same
 - **1.0.0:** first version. It was part of [Wool blanket](https://github.com/StoryUniverseStudio/wool-blanket) before
